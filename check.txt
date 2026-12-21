@@ -1,0 +1,41 @@
+Task 6 - Check the AI
+
+Total I checked: "Revenue (som)" for charging in report.xlsx (sheet Summary) = 13,300 som
+
+Charging rows from data.csv (13 rows):
+   1. 2026-10-24  Samsung   900
+   2. 2026-10-27  Xiaomi   1000
+   3. 2026-10-28  Samsung  1200
+   4. 2026-10-29  Xiaomi   1200
+   5. 2026-11-02  Honor    1100
+   6. 2026-11-03  Honor    1100
+   7. 2026-11-03  Samsung  1200
+   8. 2026-11-05  Honor    1000
+   9. 2026-11-07  Honor     800
+  10. 2026-11-13  Xiaomi    800
+  11. 2026-11-14  Xiaomi    800
+  12. 2026-11-16  Xiaomi   1200
+  13. 2026-11-18  Samsung  1000
+
+Sum step by step:
+    900
+  + 1000 =  1900
+  + 1200 =  3100
+  + 1200 =  4300
+  + 1100 =  5400
+  + 1100 =  6500
+  + 1200 =  7700
+  + 1000 =  8700
+  +  800 =  9500
+  +  800 = 10300
+  +  800 = 11100
+  + 1200 = 12300
+  + 1000 = 13300
+
+My sum: 13,300 som, 13 repairs.
+Excel:  13,300 som, 13 repairs.
+Result: it MATCHES.
+
+Extra check - screen refunds (rows with returned = yes):
+  4500 (11-11 Xiaomi) + 3400 (11-12 Xiaomi) + 3200 (11-12 Honor) + 4800 (11-14 Samsung) = 15,900 som
+Excel "Refunded (som)" for screen = 15,900. MATCHES.
