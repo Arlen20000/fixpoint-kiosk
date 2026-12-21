@@ -1,0 +1,7 @@
+ALERT: 2026-11-11 Xiaomi screen repair returned, 4500 som refunded
+ALERT: 2026-11-12 Xiaomi screen repair returned, 3400 som refunded
+ALERT: 2026-11-12 Honor screen repair returned, 3200 som refunded
+ALERT: 2026-11-14 Samsung screen repair returned, 4800 som refunded
+ALERT: week 2026-11-09..2026-11-15 - 4 of 4 screen repairs returned. Check the screen supplier!
+SLOW: 2026-10-30 Honor screen repair took 3.0 hours
+SLOW: 2026-11-06 iPhone screen repair took 3.0 hours

@@ -1,0 +1,17 @@
+Prompts I used with Claude Code
+
+Prompt 1 (I attached the lab PDF):
+  "сделать лабку с ии я разрешаю так как учитель разрешил"
+  (= "do the lab with AI, I allow it because the teacher allowed it")
+
+What Claude Code built from that prompt, step by step:
+  - design.txt: one row = one repair; columns date, phone_brand, problem,
+    price_som, hours, returned; secret problem = bad screen supplier
+    in the week 2026-11-09..2026-11-15
+  - make_data.py -> data.csv: 41 repairs, 2026-10-24..2026-11-23,
+    prices in som (screen 3000-9500, battery 1500-3500, charging 800-1500),
+    closed on Sundays, most screens returned in the bad week
+  - report.py -> report.xlsx (summary by repair type with TOTAL row,
+    money columns named "(som)"), chart.png, chart_weekday.png, alerts.txt
+
+(Add here any next prompts you send, for example fixes you ask for.)
