@@ -1,0 +1,21 @@
+FixPoint - phone repair kiosk next to the college
+Data design (Task 1)
+
+One row = one repair (one phone that a customer brought to the kiosk).
+
+Columns:
+  date         text    (YYYY-MM-DD, day of the repair)
+  phone_brand  text    (iPhone, Samsung, Xiaomi, Honor)
+  problem      text    (screen, battery, charging)
+  price_som    number  (what the customer paid, in som)
+  hours        number  (how long the repair took, in hours)
+  returned     text    (yes / no - did the customer come back because the repair failed)
+
+Business question:
+  Which type of repair (screen, battery or charging) earns the most money
+  after we give back the money for returned repairs?
+
+Secret problem:
+  From 2026-11-09 to 2026-11-15 I bought screens from a new cheap supplier.
+  Most screen repairs from that week came back broken and I had to refund them.
+  So screens look like the best business, but one bad week ate a big part of the money.
